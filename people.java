@@ -1,18 +1,23 @@
-public class people 
-{
-	public static void main(String[] args) 
-	{ 
-	    biryani b;
-		b = new biryani();	
-		b.deli();
-		b.notDeli();
-		System.out.println("Hello World!");
-		
-		pizza p;
-		p = new pizza();
-		p.deli();
-		b.notDeli();
-		
-	
-	}
+
+public class people {
+
+    public static void main(String[] args) {
+
+        biryani b = new biryani();
+
+        b.deliver();
+        System.out.println("Biryani delivered: " + b.isDelivered());
+
+        b.cancelDelivery();
+        System.out.println("Biryani delivered: " + b.isDelivered());
+
+        pizza p = new pizza();
+
+        p.deliver();
+        System.out.println("Pizza delivered: " + p.isDelivered());
+
+        p.cancelDelivery();
+        System.out.println("Pizza delivered: " + p.isDelivered());
+    }
 }
+
